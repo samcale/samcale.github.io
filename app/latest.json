@@ -1,15 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.1",
-  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.2.1.apk",
-  "sha256": "635d6dd63b6d93cfbb546522aa06bb2c73c09873c0c106b54c69edfd8b4807a5",
+  "versionCode": 7,
+  "versionName": "1.2.2",
+  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.2.2.apk",
+  "sha256": "1458fea02e302b444833aaaa9962af2ef4a30ee2e7ec392876e906cdf069fd65",
   "sizeBytes": 2326034,
   "minSdk": 26,
-  "publishedAt": "2026-12-03T13:10:37Z",
+  "publishedAt": "2026-12-03T13:20:18Z",
   "notes": [
-    "Fixes in-app updates stalling after you tap Update",
-    "Notification to reopen the app after each update",
-    "Download in browser option if an update can't install",
-    "Listen, home-screen widget, saved items with notes, share and PDF (from 1.2.0)"
+    "Explains Samsung Auto Blocker if an update is blocked",
+    "Test release for the fixed in-app updater"
   ]
 }
