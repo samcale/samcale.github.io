@@ -20,19 +20,23 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p class="meta">Morning Digest for Android &middot; Effective 3 December 2026</p>
+  <p class="meta">Morning Digest for Android &middot; Effective 4 December 2026</p>
 
   <p>Morning Digest is a personal Android app for reading a daily market digest. This policy explains what the app accesses, where that information goes and how to remove it.</p>
 
   <h2>What the app accesses</h2>
   <ul>
-    <li><strong>Google Drive, read-only.</strong> The app lists and downloads the digest files in the Drive folder named in its settings, and exports the watchlist spreadsheet named in its settings as plain text. It does not read, change or delete any other file.</li>
+    <li><strong>Google Drive, read-only.</strong> The app lists and downloads the digest files in the Drive folder named in its settings, exports the watchlist spreadsheet named in its settings as plain text, and finds its own backup file (below). It does not read, change or delete any other file.</li>
+<li><strong>Google Sheets, only when you edit your watchlist.</strong> Google asks for this permission the first time you add, change or remove a watchlist name in the app. The app uses it only to read and write the Watchlist tab of the watchlist spreadsheet named in its settings, and only when you make a change. It does not open any other spreadsheet.</li>
+<li><strong>Google Drive, files the app creates, only if you turn on backup.</strong> With backup on, the app keeps one file in your Drive, "Morning Digest notes backup.json", holding your bookmarks and notes, and reads it back if you reinstall. This permission covers only files the app itself created.</li>
     <li><strong>Notifications and alarms on your phone</strong>, so it can check for and announce the morning digest.</li>
   </ul>
 
   <h2>Where your information goes</h2>
   <ul>
-    <li>Downloaded digests, the watchlist, your bookmarks and notes, and your settings are stored only on your phone.</li>
+    <li>Downloaded digests, the watchlist, your bookmarks and notes, and your settings are stored on your phone.</li>
+<li>Watchlist changes you make in the app are written to your own watchlist spreadsheet in your Google account.</li>
+<li>If you turn on backup, a copy of your bookmarks and notes is kept in your own Google Drive. Nobody else can see it unless you share it.</li>
     <li>When you use Listen, the app passes the digest text to your phone's text-to-speech service to read it aloud. If you choose a Google voice marked "needs internet", that service sends the text to Google to produce the audio.</li>
     <li>The app has no servers of its own. It contains no analytics, advertising or tracking code.</li>
     <li>No information is sold, shared with or sent to anyone else, including the app's developer.</li>
@@ -40,15 +44,16 @@
   </ul>
 
   <h2>Network connections</h2>
-  <p>The app connects only to Google's sign-in and Drive services, and to this website about once a day to check for a newer version of the app. The update check and download send no personal information and no Google sign-in details.</p>
+  <p>The app connects only to Google's sign-in, Drive and Sheets services, and to this website about once a day to check for a newer version of the app. The update check and download send no personal information and no Google sign-in details.</p>
 
   <h2>Google user data</h2>
-  <p>Morning Digest's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google data is used only to show you your own digest and watchlist inside the app. It is not used for advertising, not transferred to others, not used to train AI or machine learning models, and not read by people.</p>
+  <p>Morning Digest's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google data is used only to show you your own digest and watchlist inside the app, to save the watchlist changes you make, and to keep your own backup. It is not used for advertising, not transferred to others, not used to train AI or machine learning models, and not read by people.</p>
 
   <h2>Removing your information</h2>
   <ul>
     <li>Uninstall the app, or clear its storage in Android's app settings, to remove everything it has stored on your phone.</li>
-    <li>Remove the app's access to your Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Turn off backup in the app's settings, and delete "Morning Digest notes backup.json" from your Drive, to remove the backup.</li>
+<li>Remove the app's access to your Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
   </ul>
 
   <h2>Changes</h2>
