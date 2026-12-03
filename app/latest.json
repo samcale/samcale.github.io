@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.2",
-  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.2.2.apk",
-  "sha256": "1458fea02e302b444833aaaa9962af2ef4a30ee2e7ec392876e906cdf069fd65",
-  "sizeBytes": 2326034,
+  "versionCode": 8,
+  "versionName": "1.2.3",
+  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.2.3.apk",
+  "sha256": "478828ec11f8772172f76c7bcadada16886cf2e4296ed3cc32499df117b8b5ad",
+  "sizeBytes": 2333226,
   "minSdk": 26,
-  "publishedAt": "2026-12-03T13:20:18Z",
+  "publishedAt": "2026-12-03T13:31:27Z",
   "notes": [
-    "Explains Samsung Auto Blocker if an update is blocked",
-    "Test release for the fixed in-app updater"
+    "More natural voices: uses Google's text-to-speech when installed, and picks its best voice",
+    "Choose a voice and play a sample in Settings, Listening"
   ]
 }
