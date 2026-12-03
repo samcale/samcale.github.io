@@ -1,15 +1,15 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.0",
-  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.2.0.apk",
-  "sha256": "0b39a2e0998740a7ac38db90c0acafe917256cccc7d874aa8b736c51283a916a",
-  "sizeBytes": 2325998,
+  "versionCode": 6,
+  "versionName": "1.2.1",
+  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.2.1.apk",
+  "sha256": "635d6dd63b6d93cfbb546522aa06bb2c73c09873c0c106b54c69edfd8b4807a5",
+  "sizeBytes": 2326034,
   "minSdk": 26,
-  "publishedAt": "2026-12-03T12:57:08Z",
+  "publishedAt": "2026-12-03T13:10:37Z",
   "notes": [
-    "Listen to the Top 3 and articles, with controls on the lock screen",
-    "Home-screen widget with the latest headline and Top 3",
-    "Save articles, Top 3 items and sections, with your own notes (Archive, Saved)",
-    "Share as text or save as PDF"
+    "Fixes in-app updates stalling after you tap Update",
+    "Notification to reopen the app after each update",
+    "Download in browser option if an update can't install",
+    "Listen, home-screen widget, saved items with notes, share and PDF (from 1.2.0)"
   ]
 }
