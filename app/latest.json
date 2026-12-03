@@ -1,14 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.0",
-  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.1.0.apk",
-  "sha256": "7698b850b78a6031fd14e7120ffe201d41d0a3050e920d63065424e4af4e7f96",
+  "versionCode": 4,
+  "versionName": "1.1.1",
+  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.1.1.apk",
+  "sha256": "9167a7ec724235ebe0ccb044824a3561ad317ac9521e10a25865226233c5f21d",
   "sizeBytes": 2289294,
   "minSdk": 26,
-  "publishedAt": "2026-12-03T12:18:24Z",
+  "publishedAt": "2026-12-03T12:37:26Z",
   "notes": [
-    "Install new versions from inside the app",
-    "Daily check for updates, with one notification per new version",
-    "Privacy policy link in Settings"
+    "Settings shows whether app updates can install from inside the app",
+    "Test release for the in-app update flow"
   ]
 }
