@@ -1,13 +1,15 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.3",
-  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.2.3.apk",
-  "sha256": "478828ec11f8772172f76c7bcadada16886cf2e4296ed3cc32499df117b8b5ad",
-  "sizeBytes": 2333226,
+  "versionCode": 9,
+  "versionName": "1.3.0",
+  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.3.0.apk",
+  "sha256": "2d432a135298c1416b7db9c17c00ee4dbfd4724eb6ecb764b8ffbf7b4e14c75c",
+  "sizeBytes": 2403970,
   "minSdk": 26,
-  "publishedAt": "2026-12-03T13:31:27Z",
+  "publishedAt": "2026-12-03T14:11:04Z",
   "notes": [
-    "More natural voices: uses Google's text-to-speech when installed, and picks its best voice",
-    "Choose a voice and play a sample in Settings, Listening"
+    "Edit your watchlist in the app: add, change or remove names (Google asks once for permission to edit the Sheet)",
+    "Back up bookmarks and notes to your Drive, and get them back after a reinstall (turn on in Settings, Backup)",
+    "Spotlight library: every company spotlight, grouped by company (Watchlist or Archive tab)",
+    "Theme tracker, upcoming results and the week's watchlist moves, ready for when the digest starts adding them"
   ]
 }
