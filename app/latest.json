@@ -1,15 +1,18 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.0",
-  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.4.0.apk",
-  "sha256": "5dc991bcccbf9de7c6fd2dfeb22334b968e9fff3f7c80694cb9382fd2aa9a668",
-  "sizeBytes": 2436858,
+  "versionCode": 12,
+  "versionName": "1.5.0",
+  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.5.0.apk",
+  "sha256": "c4e84876400277883eb6c450d011585d69f97a5b7578eaa9a1c73dd4a01b16d6",
+  "sizeBytes": 2502394,
   "minSdk": 26,
-  "publishedAt": "2026-12-03T19:13:13Z",
+  "publishedAt": "2026-12-04T10:28:39Z",
   "notes": [
-    "Company pages: tap any ticker for everything on it - dates, developments, spotlights, themes, news and your notes",
-    "Coming up: results, dividend dates and market events for the next 7 days on Home and the widget",
-    "Add a spotlighted company to your watchlist in one tap",
-    "Ready for the new US close wrap, plus a shortcut to Samsung's Auto Blocker when an update is blocked"
+    "Morning digest / US close wrap switch on Home and the Digest tab",
+    "Source numbers hidden for easier reading, with a Show sources button at the bottom",
+    "Tap a company in a report for its price chart, day move and financial-year-to-date move",
+    "Tap a sector to see the companies in it on the ASX 200 and S&P 500",
+    "Watchlist shows each name's last close and day move",
+    "Burrell research reports from your Daily Research Note, on Home, their own list and company pages",
+    "Each report section has its own colour, and Settings is split into short pages"
   ]
 }
