@@ -1,16 +1,20 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.0",
-  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.6.0.apk",
-  "sha256": "0da0af7adc0887e62f185153c9ef8cab1fa517ec802e987412e7ef3abb709518",
-  "sizeBytes": 2535158,
+  "versionCode": 14,
+  "versionName": "1.6.1",
+  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.6.1.apk",
+  "sha256": "e65907d8f1dd6c516f8fe9479f9ee153dab5743c21b3a6efd7c728d60cdcd4c6",
+  "sizeBytes": 2554810,
   "minSdk": 26,
-  "publishedAt": "2026-12-07T11:34:01Z",
+  "publishedAt": "2026-12-07T13:27:57Z",
   "notes": [
-    "Listen to the whole report, section by section, or tap the headphones on any section to hear just that part",
-    "The player shows which section is playing; tap its title to jump to another section",
-    "Clearer reading of figures, dates and money, with short pauses between parts",
-    "Optional Google cloud voices (Settings, Listening): much more natural, with a 900,000-character monthly limit so they stay free",
-    "Archive moved into the new Menu tab, with a Calendar of the week ahead you can filter by market"
+    "Tabs replace the open screen: one back press from any tab or menu screen goes Home",
+    "The Digest remembers where you were and your morning or US close wrap choice; tap Digest again for the top",
+    "Home: Read and Listen sit under the headline, with a one-line status once the edition is in",
+    "Earbud and lock-screen play, pause and skip; pauses when earbuds disconnect or a call comes in",
+    "Clearer listening: company names not tickers, tables read as sentences, notes and empty rows skipped",
+    "Player shows the section and its edition, a section list, stop at the end of a section, and 1.75x and 2x",
+    "Watchlist rows open the price sheet, which shows the digest's last close if Yahoo can't be reached",
+    "Fixes: ** marks in the US close wrap Top 3, source numbers showing when switched off, repeated watchlist text, the Fed meeting listed twice, words breaking mid-word",
+    "Menu has Saved; saving offers Undo, and backup once; Calendar shows London time and hides empty forecasts"
   ]
 }
