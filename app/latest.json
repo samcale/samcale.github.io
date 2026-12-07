@@ -1,18 +1,16 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.0",
-  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.5.0.apk",
-  "sha256": "c4e84876400277883eb6c450d011585d69f97a5b7578eaa9a1c73dd4a01b16d6",
-  "sizeBytes": 2502394,
+  "versionCode": 13,
+  "versionName": "1.6.0",
+  "apkUrl": "https://samcale.github.io/app/MorningDigest-1.6.0.apk",
+  "sha256": "0da0af7adc0887e62f185153c9ef8cab1fa517ec802e987412e7ef3abb709518",
+  "sizeBytes": 2535158,
   "minSdk": 26,
-  "publishedAt": "2026-12-04T10:28:39Z",
+  "publishedAt": "2026-12-07T11:34:01Z",
   "notes": [
-    "Morning digest / US close wrap switch on Home and the Digest tab",
-    "Source numbers hidden for easier reading, with a Show sources button at the bottom",
-    "Tap a company in a report for its price chart, day move and financial-year-to-date move",
-    "Tap a sector to see the companies in it on the ASX 200 and S&P 500",
-    "Watchlist shows each name's last close and day move",
-    "Burrell research reports from your Daily Research Note, on Home, their own list and company pages",
-    "Each report section has its own colour, and Settings is split into short pages"
+    "Listen to the whole report, section by section, or tap the headphones on any section to hear just that part",
+    "The player shows which section is playing; tap its title to jump to another section",
+    "Clearer reading of figures, dates and money, with short pauses between parts",
+    "Optional Google cloud voices (Settings, Listening): much more natural, with a 900,000-character monthly limit so they stay free",
+    "Archive moved into the new Menu tab, with a Calendar of the week ahead you can filter by market"
   ]
 }
